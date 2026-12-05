@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "title": "Conditional generative adversarial networks for phishing detection under scarce labels and a fixed false-alert budget",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "version": "0.1.0",
+    "language": "eng",
+    "description": "Research manuscript and reproducibility materials for a domain-grouped comparison of conditional GAN augmentation and simple resampling on PhiUSIIL. The package includes code, per-draw results, paired domain-bootstrap intervals and a count-repair sensitivity study.",
+    "creators": [
+      {
+        "name": "Korde, Anuprita",
+        "affiliation": "K J Somaiya School of Engineering, Mumbai, India",
+        "orcid": "0009-0005-2650-1414"
+      },
+      {
+        "name": "Dalvi, Ashwini",
+        "affiliation": "K J Somaiya School of Engineering, Mumbai, India",
+        "orcid": "0000-0001-9015-457X"
+      },
+      {
+        "name": "Korde, Sagar",
+        "affiliation": "K J Somaiya School of Engineering, Mumbai, India",
+        "orcid": "0000-0002-6289-6741"
+      },
+      {
+        "name": "Pasi, Abhijeet",
+        "affiliation": "K J Somaiya School of Engineering, Mumbai, India",
+        "orcid": "0009-0002-0841-573X"
+      },
+      {
+        "name": "Siddavatam, Irfan",
+        "affiliation": "K J Somaiya School of Engineering, Mumbai, India",
+        "orcid": "0000-0002-0858-3154"
+      }
+    ],
+    "keywords": [
+      "phishing detection",
+      "conditional generative adversarial network",
+      "class imbalance",
+      "false-positive rate",
+      "synthetic tabular data"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "10.1016/j.cose.2023.103545",
+        "relation": "references",
+        "resource_type": "publication-article"
+      }
+    ]
+  }
+}
