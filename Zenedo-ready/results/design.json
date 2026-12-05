@@ -1,0 +1,55 @@
+{
+  "source": "https://archive.ics.uci.edu/static/public/967/phiusiil+phishing+url+dataset.zip",
+  "sha256": "0a639fd03aea6308c5b1c10c92aa23c2ce1505447a9137271865cd0badc9a59a",
+  "features": [
+    "URLLength",
+    "DomainLength",
+    "TLDLength",
+    "NoOfSubDomain",
+    "NoOfLettersInURL",
+    "NoOfDegitsInURL",
+    "NoOfEqualsInURL",
+    "NoOfQMarkInURL",
+    "NoOfAmpersandInURL",
+    "NoOfOtherSpecialCharsInURL"
+  ],
+  "splits": {
+    "train": {
+      "rows": 141220,
+      "phishing": 60473,
+      "groups": 117378,
+      "legitimate": 80747
+    },
+    "calibration": {
+      "rows": 48903,
+      "phishing": 21843,
+      "groups": 39418,
+      "legitimate": 27060
+    },
+    "test": {
+      "rows": 45672,
+      "phishing": 18629,
+      "groups": 39254,
+      "legitimate": 27043
+    }
+  },
+  "seeds": [
+    11,
+    23,
+    37,
+    41,
+    53,
+    67,
+    79,
+    97
+  ],
+  "observed_bound_violation_rate": 0.0,
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:17:27) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.5.1",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3",
+  "sklearn": "1.8.0",
+  "scipy": "1.13.1",
+  "tldextract": "5.1.2"
+}
