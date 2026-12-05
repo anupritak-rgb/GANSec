@@ -37,7 +37,8 @@ The three commands reconstruct the metrics, repair ablations, paired intervals a
 | `results/paired_intervals.csv` | Six differences in recall against the matched bootstrap and two-way percentile intervals |
 | `results/mean_scores.csv`, `results/mean_diagnostics.csv` | Unrounded means used in the manuscript |
 | `results/paired_recall.png`, `results/repair_recall.png` | Figures 1 and 2 |
-| `references.csv` | 35 registry-verified DOIs in citation order, including five articles in the target journal |
+| [Citation audit](Citation_audit.md) | Results from six citation tools, disagreements and bibliography corrections |
+| [Reference ledger](references.csv) | 35 DOIs in citation order, with the verification source and tool results for each entry |
 | `zenodo-metadata.json` | Draft deposit metadata with the five creators and ORCIDs |
 | `SHA256SUMS.txt` | Digests of the deposit files, excluding this manifest itself |
 
