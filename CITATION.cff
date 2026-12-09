@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: If you use this software or the research package, please cite it as below.
+title: "GANSec: conditional generative adversarial networks for phishing detection under scarce labels and a fixed false-alert budget"
+abstract: >-
+  Research code and reproducibility materials for a domain-grouped comparison of
+  conditional GAN augmentation against simple resampling on the PhiUSIIL phishing
+  URL benchmark. Thresholds are calibrated to a 1% false-positive budget on held-out
+  legitimate records. The package contains the experiment code, per-draw results,
+  paired domain-bootstrap intervals and a count-repair sensitivity study.
+type: software
+version: 0.1.0
+license: CC-BY-4.0
+repository-code: https://github.com/anupritak-rgb/GANSec
+authors:
+  - family-names: Korde
+    given-names: Anuprita
+    affiliation: K J Somaiya School of Engineering, Mumbai, India
+    orcid: https://orcid.org/0009-0005-2650-1414
+  - family-names: Dalvi
+    given-names: Ashwini
+    affiliation: K J Somaiya School of Engineering, Mumbai, India
+    orcid: https://orcid.org/0000-0001-9015-457X
+  - family-names: Korde
+    given-names: Sagar
+    affiliation: K J Somaiya School of Engineering, Mumbai, India
+    orcid: https://orcid.org/0000-0002-6289-6741
+  - family-names: Pasi
+    given-names: Abhijeet
+    affiliation: K J Somaiya School of Engineering, Mumbai, India
+    orcid: https://orcid.org/0009-0002-0841-573X
+  - family-names: Siddavatam
+    given-names: Irfan
+    affiliation: K J Somaiya School of Engineering, Mumbai, India
+    orcid: https://orcid.org/0000-0002-0858-3154
+keywords:
+  - phishing detection
+  - conditional generative adversarial network
+  - class imbalance
+  - false-positive rate
+  - synthetic tabular data
+references:
+  - type: article
+    title: "PhiUSIIL: A diverse security profile empowered phishing URL detection framework based on similarity index and incremental learning"
+    authors:
+      - family-names: Prasad
+        given-names: Arvind
+      - family-names: Chandra
+        given-names: Shalini
+    journal: Computers & Security
+    volume: 136
+    year: 2024
+    doi: 10.1016/j.cose.2023.103545
+    notes: Source of the PhiUSIIL dataset used in this study.

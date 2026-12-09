@@ -5,6 +5,7 @@
     "publication_type": "preprint",
     "version": "0.1.0",
     "language": "eng",
+    "license": "cc-by-4.0",
     "description": "Research manuscript and reproducibility materials for a domain-grouped comparison of conditional GAN augmentation and simple resampling on PhiUSIIL. The package includes code, per-draw results, paired domain-bootstrap intervals and a count-repair sensitivity study.",
     "creators": [
       {

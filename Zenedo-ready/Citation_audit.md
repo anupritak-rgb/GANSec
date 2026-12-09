@@ -8,14 +8,14 @@ The first appearances of the citations run from 1 through 35. Each of the 39 in-
 
 | Tool and version checked | Input and method | Result |
 | --- | --- | --- |
-| [RefChecker](https://github.com/markrussinovich/refchecker/tree/684f9b3) | CLI applied to the final Word bibliography transcribed to BibTeX | 35 checked, zero errors, zero unverified. One venue warning at [3] arose from the HTML encoding of the ampersand in *Computers & Security*. |
+| [RefChecker](https://github.com/markrussinovich/refchecker/tree/684f9b3) (`markrussinovich/refchecker`) | CLI applied to the final Word bibliography transcribed to BibTeX | 35 checked, zero errors, zero unverified. One venue warning at [3] arose from the HTML encoding of the ampersand in *Computers & Security*. |
 | [HalluCiteChecker](https://github.com/yusuke1997/HalluCiteChecker/tree/aaed69e) | Fuzzy title matcher, threshold 90, with a local corpus of the 35 titles retrieved from the DOI registries | 35 titles matched. The separate row-by-row check also confirmed each title against its own DOI. |
 | [PaperAnalysisUtility](https://github.com/DiePaupi/PaperAnalysisUtility/tree/7784f4a) | Numeric citation parser applied to the Word paragraphs up to the reference list | 39 citation groups, 35 distinct entries cited, zero unresolved groups. |
 | [References-Validation / CheckIfExist](https://zabbonat.github.io/References-Validation/) ([source](https://github.com/zabbonat/References-Validation/tree/c708ed9)) | Fallback resolver given the DOI, cited fields and literal Word entry | 35 exact DOI matches. Crossref supplied 31, arXiv three and OpenAlex one. |
 | [Hallucinator](https://github.com/gianlucasb/hallucinator) 0.2.2 | Python validator supplied with the cited title, surnames and DOI | 29 verified, five mismatches and one lookup miss. The six flagged entries are documented below. |
 | [CiteVerifier](https://github.com/NKU-AOSP-Lab/CiteVerifier/tree/58f58d7) | DBLP title matcher, minimum similarity 0.90. An official DBLP query for DOI variants and exact titles supplied 26 candidate publication records. | 21 title matches. Fourteen entries had no match in the retrieved records. A title match can refer to another edition of a work. |
 
-Several tools query the same metadata providers. The citation ledger records the raw status from each tool beside the DOI, registry and OpenAlex record so readers can trace disagreements. The checks cover bibliographic identity and citation order. Interpretation of the sources is an editorial judgment. [Reference-level results](references.csv)
+Several tools query the same metadata providers. The RefChecker row refers to `markrussinovich/refchecker`, the bibliography checker linked above, and not to the similarly named `amazon-science/RefChecker`, which detects hallucinations in generated text. The citation ledger records the raw status from each tool beside the DOI, registry and OpenAlex record so readers can trace disagreements. The checks cover bibliographic identity and citation order. Interpretation of the sources is an editorial judgment. [Reference-level results](references.csv)
 
 ## Bibliography corrections
 
