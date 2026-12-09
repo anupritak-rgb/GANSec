@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Anuprita Korde, Ashwini Dalvi, Sagar Korde, Abhijeet Pasi and Irfan Siddavatam
 """Reproduce the offline, aggregate-only PhiUSIIL augmentation study."""
 import argparse
 import hashlib

@@ -40,11 +40,12 @@ The three commands reconstruct the metrics, repair ablations, paired intervals a
 | [Citation audit](Citation_audit.md) | Results from six citation tools, disagreements and bibliography corrections |
 | [Reference ledger](references.csv) | 35 DOIs in citation order, with the verification source and tool results for each entry |
 | `zenodo-metadata.json` | Draft deposit metadata with the five creators, ORCIDs and the CC BY 4.0 license |
-| `LICENSE` | Creative Commons Attribution 4.0 International legal code |
+| `LICENSE` | Creative Commons Attribution 4.0 International legal code, for the manuscript, results and audit |
+| `LICENSE-CODE` | MIT license, for `experiment.py`, `sensitivity.py` and `summarise.py` |
 | `SHA256SUMS.txt` | Digests of the deposit files, excluding this manifest itself |
 
 CSV recalls, false-positive rates and average precision are fractions. Multiply recall and false-positive rates by 100 for percentages. In the interval table, multiply differences by 100 for percentage points. A `+projection` arm applies rounding and then the length bounds. The sensitivity analysis isolates those operations. The calibration budget and the reference prevalence for AP are both 1% and have different meanings.
 
 ## Deposit status
 
-The package is staged locally for author review. Confirm the corresponding author and the declarations before public deposit. The package is released under the Creative Commons Attribution 4.0 International license, recorded in `LICENSE` and in the `license` field of the deposit metadata. Confirm that choice and the publication date at release. Zenodo assigns the deposit DOI when it is reserved or published.
+The package is staged locally for author review. Confirm the corresponding author and the declarations before public deposit. The manuscript, results, figures and citation audit are released under the Creative Commons Attribution 4.0 International license in `LICENSE`. The three analysis scripts are released under the MIT license in `LICENSE-CODE` and carry `SPDX-License-Identifier: MIT` headers. The deposit metadata records `cc-by-4.0` because Zenodo accepts one license field. Confirm both choices and the publication date at release. Zenodo assigns the deposit DOI when it is reserved or published.

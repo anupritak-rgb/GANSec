@@ -19,4 +19,6 @@ The target journal is the *Journal of Cyber Security Technology*. The Word manus
 
 ## Reuse
 
-This repository is released under the [Creative Commons Attribution 4.0 International license](LICENSE), recorded for the deposit in `Zenedo-ready/zenodo-metadata.json`. Cite the work using [CITATION.cff](CITATION.cff). The original PhiUSIIL records stay under UCI's own CC BY 4.0 notice and are not redistributed here; only derived aggregate results accompany the package.
+The three analysis scripts, `Zenedo-ready/experiment.py`, `Zenedo-ready/sensitivity.py` and `Zenedo-ready/summarise.py`, are released under the [MIT license](LICENSE-CODE). Each carries an `SPDX-License-Identifier: MIT` header. Everything else, including the manuscript, the results, the figures and the citation audit, is released under the [Creative Commons Attribution 4.0 International license](LICENSE).
+
+Cite the work using [CITATION.cff](CITATION.cff). The deposit metadata records CC BY 4.0, because Zenodo accepts a single license field; the MIT terms for the three scripts are carried by `LICENSE-CODE` inside the package. The original PhiUSIIL records stay under UCI's own CC BY 4.0 notice and are not redistributed here; only derived aggregate results accompany the package.

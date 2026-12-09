@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Anuprita Korde, Ashwini Dalvi, Sagar Korde, Abhijeet Pasi and Irfan Siddavatam
 """Post hoc repair decomposition and paired uncertainty for held-out phishing domains."""
 from pathlib import Path
 import argparse

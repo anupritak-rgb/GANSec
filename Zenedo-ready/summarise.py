@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Anuprita Korde, Ashwini Dalvi, Sagar Korde, Abhijeet Pasi and Irfan Siddavatam
 """Build the paper's descriptive tables and figures from the per-draw results."""
 from pathlib import Path
 import argparse
