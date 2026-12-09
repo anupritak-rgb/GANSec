@@ -4,6 +4,7 @@
 *.txt text eol=lf
 *.json text eol=lf
 *.cff text eol=lf
+LICENSE text eol=lf
 *.docx binary
 *.png binary
 *.pdf binary
