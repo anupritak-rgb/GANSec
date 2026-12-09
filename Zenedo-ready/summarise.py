@@ -24,8 +24,8 @@ def run(folder):
     assert len(diag)==64 and len(sen)==144 and len(ci)==6
     assert np.isfinite(sc[["recall","fpr","ap01","threshold"]]).all().all()
     means=sc.groupby(["arm","model","budget"])[["recall","fpr","ap01"]].mean()
-    means.to_csv(folder/"mean_scores.csv")
-    diag.groupby(["arm","budget"])[["ks","noninteger","bound_failure","unique_fraction"]].mean().to_csv(folder/"mean_diagnostics.csv")
+    means.to_csv(folder/"mean_scores.csv",lineterminator="\n")
+    diag.groupby(["arm","budget"])[["ks","noninteger","bound_failure","unique_fraction"]].mean().to_csv(folder/"mean_diagnostics.csv",lineterminator="\n")
     plt.rcParams.update({"font.family":"DejaVu Sans","font.size":9.5,"axes.spines.top":False,
                          "axes.spines.right":False,"savefig.dpi":280})
     fig, axes=plt.subplots(1,2,figsize=(7.2,2.9),sharey=True,layout="constrained")

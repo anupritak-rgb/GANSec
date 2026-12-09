@@ -77,8 +77,8 @@ def run(archive,out):
             delta=effects[:,j,:].sum(axis=1)/counts.sum()
             intervals.append(dict(budget=budget,arm=arm,mean=delta.mean(),lo=ci[0,j],hi=ci[1,j],
                                   wins=int((delta>0).sum()),groups=len(group_names),bootstrap_draws=2000))
-    pd.DataFrame(rows).to_csv(out/"repair_sensitivity.csv",index=False)
-    pd.DataFrame(intervals).to_csv(out/"paired_intervals.csv",index=False)
+    pd.DataFrame(rows).to_csv(out/"repair_sensitivity.csv",index=False,lineterminator="\n")
+    pd.DataFrame(intervals).to_csv(out/"paired_intervals.csv",index=False,lineterminator="\n")
 
 
 if __name__=="__main__":

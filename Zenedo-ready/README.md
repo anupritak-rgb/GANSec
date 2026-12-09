@@ -23,7 +23,7 @@ The experiment downloads the UCI archive on first use and checks its SHA-256 dig
 
 A fresh run reproduced all 256 primary score records and 64 diagnostic records exactly after excluding wall-clock time. The repair analysis also asserted that its refits reproduced the original boosted-tree recall values.
 
-The three commands reconstruct the metrics, repair ablations, paired intervals and figures. Runtime measurements depend on hardware. Compare the other output columns within floating-point tolerance if using a different operating system or numerical library build. Evaluation used one fixed domain split and eight paired draws. The protocol was committed locally before training. The seed-and-domain uncertainty analysis and repair-only ablations were added after seeing the primary results. They are exploratory.
+The three commands reconstruct the metrics, repair ablations, paired intervals and figures. Runtime measurements depend on hardware. Compare the other output columns within floating-point tolerance if using a different operating system or numerical library build. Every result CSV is written with newline endings, so a regenerated file can be compared against the digest in `SHA256SUMS.txt` directly on any operating system. Evaluation used one fixed domain split and eight paired draws. The protocol was committed locally before training. The seed-and-domain uncertainty analysis and repair-only ablations were added after seeing the primary results. They are exploratory.
 
 ## Files
 

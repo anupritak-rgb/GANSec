@@ -204,8 +204,8 @@ def run(archive, out):
                                     x[b>=80],y[b>=80],weights,seed)
                     rows.append(dict(seed=seed,budget=budget,arm=arm,model=model,**result))
             print(f"Completed seed {seed}, budget {budget}",flush=True)
-    pd.DataFrame(rows).to_csv(out/"scores.csv",index=False)
-    pd.DataFrame(diagnostics).to_csv(out/"diagnostics.csv",index=False)
+    pd.DataFrame(rows).to_csv(out/"scores.csv",index=False,lineterminator="\n")
+    pd.DataFrame(diagnostics).to_csv(out/"diagnostics.csv",index=False,lineterminator="\n")
 
 
 if __name__ == "__main__":
