@@ -3,3 +3,5 @@ __pycache__/
 ~$*
 *.pyc
 Thumbs.db
+# Rewritten manuscript: deliberately not published to GitHub or Zenodo
+Manuscript-v2/
