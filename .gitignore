@@ -5,3 +5,6 @@ __pycache__/
 Thumbs.db
 # Rewritten manuscript: deliberately not published to GitHub or Zenodo
 Manuscript-v2/
+
+# Extractions of the deposit archive, which duplicate Zenedo-ready/
+GANSec_Zenodo/

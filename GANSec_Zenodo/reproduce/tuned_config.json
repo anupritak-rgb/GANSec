@@ -1,9 +1,0 @@
-{
-  "width": 128,
-  "depth": 3,
-  "lr": 0.001,
-  "steps": 2000,
-  "lam": 1.0,
-  "batch": 64,
-  "project": true
-}
