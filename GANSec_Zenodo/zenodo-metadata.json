@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "title": "Reproducibility package: composition artefacts in the PhiUSIIL phishing benchmark and conditional generative augmentation at a calibrated false-alert budget",
+    "upload_type": "software",
+    "version": "1.0.0",
+    "language": "eng",
+    "license": "cc-by-4.0",
+    "description": "Code, pinned environments and per-draw results reproducing a study of the PhiUSIIL phishing URL benchmark and of minority augmentation at a calibrated 1% false-alert budget. Seven experiments cover the corpus audit (provenance split, query-character artefact, feature-preparation discrepancy), the eight-operator comparison with domain-grouped splits and paired cluster-bootstrap intervals, a 40-configuration tuned conditional generator, CTGAN at published defaults, a rerun of all operators on coordinates recomputed from the released URLs, and the same diagnostics on an independent control corpus. A verifier re-derives every reported number from the result files. The article is not included in this deposit.",
+    "creators": [
+      {
+        "name": "Korde, Anuprita",
+        "affiliation": "K J Somaiya School of Engineering, Mumbai, India",
+        "orcid": "0009-0005-2650-1414"
+      },
+      {
+        "name": "Dalvi, Ashwini",
+        "affiliation": "K J Somaiya School of Engineering, Mumbai, India",
+        "orcid": "0000-0001-9015-457X"
+      },
+      {
+        "name": "Korde, Sagar",
+        "affiliation": "K J Somaiya School of Engineering, Mumbai, India",
+        "orcid": "0000-0002-6289-6741"
+      },
+      {
+        "name": "Pasi, Abhijeet",
+        "affiliation": "K J Somaiya School of Engineering, Mumbai, India",
+        "orcid": "0009-0002-0841-573X"
+      },
+      {
+        "name": "Siddavatam, Irfan",
+        "affiliation": "K J Somaiya School of Engineering, Mumbai, India",
+        "orcid": "0000-0002-0858-3154"
+      }
+    ],
+    "keywords": [
+      "phishing detection",
+      "benchmark audit",
+      "conditional generative adversarial network",
+      "class imbalance",
+      "calibrated operating point",
+      "synthetic tabular data",
+      "reproducibility"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://archive.ics.uci.edu/dataset/967/phiusiil+phishing+url+dataset",
+        "relation": "references",
+        "resource_type": "dataset"
+      },
+      {
+        "identifier": "10.17632/c2gw7fy2j4.3",
+        "relation": "references",
+        "resource_type": "dataset"
+      },
+      {
+        "identifier": "10.48550/arxiv.1907.00503",
+        "relation": "references",
+        "resource_type": "publication-preprint"
+      }
+    ]
+  }
+}
