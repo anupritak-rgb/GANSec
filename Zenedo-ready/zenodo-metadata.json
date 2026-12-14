@@ -1,12 +1,11 @@
 {
   "metadata": {
-    "title": "Conditional generative adversarial networks for phishing detection under scarce labels and a fixed false-alert budget",
-    "upload_type": "publication",
-    "publication_type": "preprint",
-    "version": "0.1.0",
+    "title": "Reproducibility package: composition artefacts in the PhiUSIIL phishing benchmark and conditional generative augmentation at a calibrated false-alert budget",
+    "upload_type": "software",
+    "version": "1.0.0",
     "language": "eng",
     "license": "cc-by-4.0",
-    "description": "Research manuscript and reproducibility materials for a domain-grouped comparison of conditional GAN augmentation and simple resampling on PhiUSIIL. The package includes code, per-draw results, paired domain-bootstrap intervals and a count-repair sensitivity study.",
+    "description": "Code, pinned environments and per-draw results reproducing a study of the PhiUSIIL phishing URL benchmark and of minority augmentation at a calibrated 1% false-alert budget. Seven experiments cover the corpus audit (provenance split, query-character artefact, feature-preparation discrepancy), the eight-operator comparison with domain-grouped splits and paired cluster-bootstrap intervals, a 40-configuration tuned conditional generator, CTGAN at published defaults, a rerun of all operators on coordinates recomputed from the released URLs, and the same diagnostics on an independent control corpus. A verifier re-derives every reported number from the result files. The article is not included in this deposit.",
     "creators": [
       {
         "name": "Korde, Anuprita",
@@ -36,16 +35,28 @@
     ],
     "keywords": [
       "phishing detection",
+      "benchmark audit",
       "conditional generative adversarial network",
       "class imbalance",
-      "false-positive rate",
-      "synthetic tabular data"
+      "calibrated operating point",
+      "synthetic tabular data",
+      "reproducibility"
     ],
     "related_identifiers": [
       {
-        "identifier": "10.1016/j.cose.2023.103545",
+        "identifier": "https://archive.ics.uci.edu/dataset/967/phiusiil+phishing+url+dataset",
         "relation": "references",
-        "resource_type": "publication-article"
+        "resource_type": "dataset"
+      },
+      {
+        "identifier": "10.17632/c2gw7fy2j4.3",
+        "relation": "references",
+        "resource_type": "dataset"
+      },
+      {
+        "identifier": "10.48550/arxiv.1907.00503",
+        "relation": "references",
+        "resource_type": "publication-preprint"
       }
     ]
   }
